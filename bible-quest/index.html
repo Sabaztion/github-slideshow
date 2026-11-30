@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4a90e2">
+  <title>Verse Quest</title>
+  <meta name="description" content="A fun Bible memory adventure for kids: play games, earn stars, and hide God's Word in your heart.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand" data-go="home" aria-label="Home">📖 <span>Verse Quest</span></button>
+    <div class="stats" id="stats"></div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <nav class="tabs" id="tabs">
+    <button data-go="home"><span>🏠</span>Home</button>
+    <button data-go="map"><span>🗺️</span>Quest</button>
+    <button data-go="read"><span>📖</span>Read</button>
+    <button data-go="badges"><span>🏅</span>Badges</button>
+    <button data-go="parent"><span>👪</span>Grown-ups</button>
+  </nav>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
