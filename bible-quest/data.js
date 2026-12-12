@@ -3,15 +3,12 @@
  * "meaning", "think", "tryThis" are kid-friendly study notes, not Scripture.
  */
 window.VQ_DATA = {
-  worlds: [
-    { id: "w1", name: "Seed Valley", icon: "🌱", color: "#5cc46b",
-      verses: ["gen1-1", "1jn4-19", "ps118-24", "eph4-32"] },
-    { id: "w2", name: "Lamp Forest", icon: "🏮", color: "#f5a623",
-      verses: ["ps119-105", "php4-13", "ps56-3", "pro3-5"] },
-    { id: "w3", name: "Shepherd Hills", icon: "🐑", color: "#4a90e2",
-      verses: ["jhn3-16", "jos1-9", "ps23-1", "rom3-23"] },
-    { id: "w4", name: "Eagle Mountain", icon: "🦅", color: "#9b59b6",
-      verses: ["mat22-37", "gal5-22", "isa40-31", "2ti3-16"] }
+  /* The journey: 4 chapters, each a stretch of the path with 4 stops. */
+  chapters: [
+    { id: "c1", name: "Seed Valley", icon: "🌱", color: "#4cb85c", stops: ["s1", "s2", "s3", "s4"] },
+    { id: "c2", name: "Brave Hearts Road", icon: "🛡️", color: "#f5a623", stops: ["s5", "s6", "s7", "s8"] },
+    { id: "c3", name: "Promise Hills", icon: "⭐", color: "#4a90e2", stops: ["s9", "s10", "s11", "s12"] },
+    { id: "c4", name: "Good News Mountain", icon: "🌅", color: "#9b59b6", stops: ["s13", "s14", "s15", "s16"] }
   ],
 
   verses: {
@@ -177,39 +174,57 @@ window.VQ_DATA = {
     }
   },
 
-  /* Reading Quest: Bible stories in order. Kids read in their own Bible,
-     then answer one question to unlock the next story. */
+  /* Journey stops: each pairs a Bible story (read in your own Bible, then
+     answer one question) with a verse to memorize. "link" explains the pairing. */
   stories: [
-    { id: "s1", icon: "🌍", title: "God Makes Everything", ref: "Genesis 1",
+    { id: "s1", icon: "🌍", title: "God Makes Everything", ref: "Genesis 1", verse: "gen1-1",
+      link: "God created everything, and this verse is the very first sentence of the story!",
       q: "What did God make on the very first day?", a: "Light", opts: ["Light", "Animals", "People"] },
-    { id: "s2", icon: "🌈", title: "Noah and the Big Boat", ref: "Genesis 6–9",
+    { id: "s2", icon: "🌈", title: "Noah and the Big Boat", ref: "Genesis 6–9", verse: "pro3-5",
+      link: "Building a giant boat on dry land didn't seem to make sense, but Noah trusted God instead of his own understanding.",
       q: "What sign did God put in the sky?", a: "A rainbow", opts: ["A star", "A rainbow", "The moon"] },
-    { id: "s3", icon: "✨", title: "God's Promise to Abram", ref: "Genesis 15",
+    { id: "s3", icon: "✨", title: "God's Promise to Abram", ref: "Genesis 15", verse: "isa40-31",
+      link: "Abram waited many years for God's promise to come true. Those who wait on the LORD get new strength!",
       q: "God told Abram to look up and count what?", a: "The stars", opts: ["The clouds", "The birds", "The stars"] },
-    { id: "s4", icon: "🧥", title: "Joseph's Special Coat", ref: "Genesis 37",
+    { id: "s4", icon: "🧥", title: "Joseph's Special Coat", ref: "Genesis 37", verse: "gal5-22",
+      link: "Joseph went through many hard years. God grew patience and goodness in him, like fruit on a tree.",
       q: "Who gave Joseph his special coat?", a: "His father", opts: ["His brothers", "His father", "A king"] },
-    { id: "s5", icon: "🧺", title: "Baby Moses", ref: "Exodus 2",
+    { id: "s5", icon: "🧺", title: "Baby Moses", ref: "Exodus 2", verse: "ps23-1",
+      link: "God watched over baby Moses like a good shepherd watches over his sheep.",
       q: "Where was baby Moses hidden?", a: "In a basket by the river", opts: ["In a cave", "In a basket by the river", "In a tent"] },
-    { id: "s6", icon: "🌊", title: "Crossing the Red Sea", ref: "Exodus 14",
+    { id: "s6", icon: "🌊", title: "Crossing the Red Sea", ref: "Exodus 14", verse: "ps118-24",
+      link: "After God brought His people safely through the sea, they sang and celebrated what He had done!",
       q: "What did God open up so His people could cross?", a: "The Red Sea", opts: ["A mountain", "The Red Sea", "A big gate"] },
-    { id: "s7", icon: "🎺", title: "The Walls of Jericho", ref: "Joshua 6",
+    { id: "s7", icon: "🎺", title: "The Walls of Jericho", ref: "Joshua 6", verse: "ps119-105",
+      link: "Israel followed God's instructions exactly, even when they seemed strange. God's Word lights the way!",
       q: "How many days did Israel march around Jericho?", a: "Seven", opts: ["Three", "Seven", "Forty"] },
-    { id: "s8", icon: "🪨", title: "David and Goliath", ref: "1 Samuel 17",
+    { id: "s8", icon: "🪨", title: "David and Goliath", ref: "1 Samuel 17", verse: "jos1-9",
+      link: "David could be brave against a giant because he knew the LORD was with him.",
       q: "How many smooth stones did David pick up?", a: "Five", opts: ["One", "Five", "Ten"] },
-    { id: "s9", icon: "🦁", title: "Daniel and the Lions", ref: "Daniel 6",
+    { id: "s9", icon: "🦁", title: "Daniel and the Lions", ref: "Daniel 6", verse: "mat22-37",
+      link: "Daniel loved God with all his heart and kept praying to Him, even when the law said not to.",
       q: "Who shut the lions' mouths?", a: "An angel God sent", opts: ["The king", "An angel God sent", "Daniel's friends"] },
-    { id: "s10", icon: "🐋", title: "Jonah and the Great Fish", ref: "Jonah 1–2",
+    { id: "s10", icon: "🐋", title: "Jonah and the Great Fish", ref: "Jonah 1–2", verse: "rom3-23",
+      link: "Jonah ran away from God. All of us do wrong things, and we all need God's forgiveness.",
       q: "What swallowed Jonah?", a: "A great fish", opts: ["A great fish", "A lion", "A whirlpool"] },
-    { id: "s11", icon: "⭐", title: "Jesus Is Born", ref: "Luke 2",
+    { id: "s11", icon: "⭐", title: "Jesus Is Born", ref: "Luke 2", verse: "1jn4-19",
+      link: "God showed His love first by sending baby Jesus.",
       q: "Where was baby Jesus laid?", a: "In a manger", opts: ["In a palace", "In a manger", "In a boat"] },
-    { id: "s12", icon: "🍞", title: "Jesus Feeds 5,000", ref: "John 6",
+    { id: "s12", icon: "🍞", title: "Jesus Feeds 5,000", ref: "John 6", verse: "php4-13",
+      link: "A boy gave Jesus his small lunch, and Jesus did something amazing with it. Christ gives us strength to do what we can't do alone.",
       q: "What did the boy have?", a: "Five loaves and two fish", opts: ["Two loaves and five fish", "Five loaves and two fish", "Ten apples"] },
-    { id: "s13", icon: "🤕", title: "The Good Samaritan", ref: "Luke 10",
+    { id: "s13", icon: "🤕", title: "The Good Samaritan", ref: "Luke 10", verse: "eph4-32",
+      link: "The Samaritan was kind to a hurt stranger. Be kind one to another!",
       q: "Who stopped to help the hurt man?", a: "A Samaritan", opts: ["A priest", "A Samaritan", "A soldier"] },
-    { id: "s14", icon: "⛵", title: "Jesus Calms the Storm", ref: "Mark 4",
+    { id: "s14", icon: "⛵", title: "Jesus Calms the Storm", ref: "Mark 4", verse: "ps56-3",
+      link: "The disciples were scared in the storm. When we're afraid, we can trust Jesus too.",
       q: "What did Jesus say to the sea?", a: "Peace, be still", opts: ["Go away", "Peace, be still", "Be louder"] },
-    { id: "s15", icon: "🌅", title: "Jesus Is Alive!", ref: "Matthew 28",
-      q: "What did the angel say about Jesus?", a: "He is risen", opts: ["He is sleeping", "He is risen", "He went fishing"] }
+    { id: "s15", icon: "🌅", title: "Jesus Is Alive!", ref: "Matthew 28", verse: "jhn3-16",
+      link: "Jesus died and rose again, so whoever believes in Him can have everlasting life.",
+      q: "What did the angel say about Jesus?", a: "He is risen", opts: ["He is sleeping", "He is risen", "He went fishing"] },
+    { id: "s16", icon: "📜", title: "Timothy Learns God's Word", ref: "2 Timothy 3:14-17", verse: "2ti3-16",
+      link: "Timothy learned the Scriptures when he was a kid, just like you! All Scripture comes from God.",
+      q: "Since when had Timothy known the holy scriptures?", a: "Since he was a child", opts: ["Since he was a child", "Since he became a king", "Since last week"] }
   ],
 
   ranks: [
@@ -232,8 +247,8 @@ window.VQ_DATA = {
     { id: "streak3", icon: "🔥", name: "On Fire", desc: "Practice 3 days in a row" },
     { id: "streak7", icon: "☄️", name: "Unstoppable", desc: "Practice 7 days in a row" },
     { id: "review", icon: "🔁", name: "Remember-er", desc: "Finish 5 daily reviews" },
-    { id: "reader5", icon: "📖", name: "Story Seeker", desc: "Finish 5 Reading Quest stories" },
-    { id: "reader15", icon: "🏆", name: "Whole Story", desc: "Finish the whole Reading Quest" },
+    { id: "reader5", icon: "📖", name: "Story Seeker", desc: "Read 5 stories on the journey" },
+    { id: "reader15", icon: "🏆", name: "Whole Story", desc: "Read every story on the journey" },
     { id: "study5", icon: "🔍", name: "Deep Diver", desc: "Open Deep Study 5 times" },
     { id: "custom", icon: "✍️", name: "From My Bible", desc: "Add a verse from your own Bible" }
   ]
