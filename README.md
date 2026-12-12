@@ -16,7 +16,7 @@ This course is using the :sparkles: open source project [reveal.js](https://gith
 
 Open [`bible-quest/index.html`](bible-quest/index.html) in any browser (or visit `/bible-quest/` on GitHub Pages). It can be installed to a phone's home screen and works offline.
 
-- **The Journey:** 16 stops from Creation to 2 Timothy, in 4 chapters. Each stop pairs a Bible story (read in your own Bible, then answer a question) with a verse that goes with it.
+- **The Journey:** 32 stops from Creation to the early church, in 8 chapters. Each stop pairs a Bible story (read in your own Bible, then answer a question) with a verse that goes with it.
 - **4 verse games that get harder:** Read & Listen → Missing Words → Verse Builder → Memory Path. Big Explorers also get a bonus **Type It!** challenge.
 - **Little Explorer mode (ages 4–7)** reads aloud and uses fewer, easier choices. **Big Explorer mode (ages 8–12)** adds typing.
 - **Several explorers per device**, each with their own progress, stars, XP, ranks, badges and streaks.

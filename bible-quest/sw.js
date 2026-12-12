@@ -1,5 +1,5 @@
 /* Verse Quest offline support: serve saved files first, refresh them in the background. */
-const CACHE = "verse-quest-v2";
+const CACHE = "verse-quest-v3";
 const FILES = [
   "./", "index.html", "styles.css", "data.js", "app.js", "manifest.webmanifest",
   "icon.svg", "icon-192.png", "icon-512.png", "apple-touch-icon.png"

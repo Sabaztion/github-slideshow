@@ -83,7 +83,7 @@
     const c = DB.custom.find((x) => x.id === id);
     return c ? Object.assign({ custom: true }, c) : null;
   }
-  const stops = D.stories;
+  const stops = D.chapters.flatMap((c) => c.stops.map((id) => D.stories.find((s) => s.id === id)));
   const stopIndexOfVerse = (id) => stops.findIndex((s) => s.verse === id);
   const chapterOf = (sid) => D.chapters.find((c) => c.stops.includes(sid));
   function prog(id) {
@@ -94,7 +94,9 @@
   const mastered = (id) => !!(S.v[id] && S.v[id].stars.slice(0, 4).every((s) => s > 0));
   const totalStars = (id) => (S.v[id] ? S.v[id].stars.slice(0, 4).reduce((a, b) => a + b, 0) : 0);
   const storyDone = (sid) => !!S.reading[sid];
-  const stopUnlocked = (i) => S.unlockAll || i === 0 || mastered(stops[i - 1].verse);
+  /* A stop opens when the one before it is learned. Stops a child already started stay open,
+     so new stops added to the journey never lock someone out of their progress. */
+  const stopUnlocked = (i) => S.unlockAll || i === 0 || mastered(stops[i - 1].verse) || storyDone(stops[i].id);
   const stopDone = (i) => storyDone(stops[i].id) && mastered(stops[i].verse);
   function verseUnlocked(id) {
     if (DB.custom.some((c) => c.id === id)) return true;
@@ -229,7 +231,9 @@
       world: D.chapters.some((c) => c.stops.every((sid) => mastered(stops.find((s) => s.id === sid).verse))),
       perfect: S.perfect, streak3: st >= 3, streak7: st >= 7,
       review: S.reviews >= 5, reader5: read >= 5, reader15: read >= stops.length,
-      study5: S.studyOpens >= 5, custom: DB.custom.length > 0
+      study5: S.studyOpens >= 5, custom: DB.custom.length > 0,
+      master15: m >= 15, typeit: Object.values(S.v).some((p) => p.stars[4] > 0),
+      journey: stops.every((s, i) => stopDone(i))
     };
     D.badges.forEach((b, i) => {
       if (has[b.id] && !S.badges.includes(b.id)) {
@@ -450,7 +454,7 @@
         <span class="grow"><b>Read ${esc(s.ref)}</b><br><span class="muted small">Read it in your Bible, then answer a question</span></span>
         ${read ? '<span class="badge-done">Done ✓</span>' : "<span>▶️</span>"}</button>
       <h2>Step 2 · The Verse: ${esc(v.ref)}</h2>
-      ${read ? `<div class="verse">${esc(v.text)}</div>
+      ${read || S.unlockAll ? `<div class="verse">${esc(v.text)}</div>
       <div class="row" style="margin:10px 0">
         <button class="btn ghost" data-speak="${v.id}">🔊 Listen</button>
         <button class="btn purple" data-go="study/${v.id}">🔍 Deep Study</button>
@@ -921,7 +925,7 @@
         <div class="row"><button class="btn" id="psave">Save name</button><button class="btn red" id="reset">Reset ${esc(S.name)}'s progress</button></div>
       </div>
       <div class="card small muted">
-        <b>How it works:</b> the journey has 16 stops from Genesis to 2 Timothy. At each stop your child reads a Bible story in their own Bible, answers a question, then learns a verse that goes with the story through 4 games that get harder.
+        <b>How it works:</b> the journey has ${stops.length} stops in ${D.chapters.length} chapters, from Creation to the early church. At each stop your child reads a Bible story in their own Bible, answers a question, then learns a verse that goes with the story through 4 games that get harder.
         After a verse is mastered, Verse Quest brings it back for memory checks after 1, 3, 7, 14, 30 and 60 days.
         <b>Little Explorer</b> reads things aloud and uses fewer, easier choices. <b>Big Explorer</b> adds a bonus Type It challenge.
         Built-in verses use the King James Version (public domain). Progress is saved only on this device.

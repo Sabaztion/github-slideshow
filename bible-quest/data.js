@@ -5,10 +5,14 @@
 window.VQ_DATA = {
   /* The journey: 4 chapters, each a stretch of the path with 4 stops. */
   chapters: [
-    { id: "c1", name: "Seed Valley", icon: "🌱", color: "#4cb85c", stops: ["s1", "s2", "s3", "s4"] },
-    { id: "c2", name: "Brave Hearts Road", icon: "🛡️", color: "#f5a623", stops: ["s5", "s6", "s7", "s8"] },
-    { id: "c3", name: "Promise Hills", icon: "⭐", color: "#4a90e2", stops: ["s9", "s10", "s11", "s12"] },
-    { id: "c4", name: "Good News Mountain", icon: "🌅", color: "#9b59b6", stops: ["s13", "s14", "s15", "s16"] }
+    { id: "c1", name: "Seed Valley", icon: "🌱", color: "#4cb85c", stops: ["s1", "s2", "s3", "s17"] },
+    { id: "c2", name: "Wilderness Trail", icon: "🏜️", color: "#e08a3c", stops: ["s4", "s5", "s18", "s6"] },
+    { id: "c3", name: "Promised Land", icon: "🍇", color: "#8e6bd6", stops: ["s19", "s7", "s20", "s21"] },
+    { id: "c4", name: "Brave Hearts Road", icon: "🛡️", color: "#f5a623", stops: ["s8", "s22", "s10", "s24"] },
+    { id: "c5", name: "Promise Hills", icon: "⭐", color: "#4a90e2", stops: ["s9", "s23", "s11", "s25"] },
+    { id: "c6", name: "Galilee Shore", icon: "🎣", color: "#20a4a4", stops: ["s26", "s14", "s12", "s13"] },
+    { id: "c7", name: "Shepherd's Fields", icon: "🐑", color: "#5cb85c", stops: ["s27", "s28", "s29", "s15"] },
+    { id: "c8", name: "Good News Mountain", icon: "🌅", color: "#9b59b6", stops: ["s30", "s31", "s32", "s16"] }
   ],
 
   verses: {
@@ -171,6 +175,166 @@ window.VQ_DATA = {
       think: "Why is it important that the Bible comes from God?",
       tryThis: "Tell someone one thing you learned from the Bible this week.",
       connect: ["Psalm 119:105", "Hebrews 4:12"]
+    },
+    "ps4-8": {
+      ref: "Psalm 4:8",
+      text: "I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.",
+      context: "King David wrote this song. It makes a perfect bedtime prayer!",
+      words: [["dwell", "Live or stay"], ["safety", "Being kept safe from harm"]],
+      meaning: "I can go to sleep without being afraid, because God keeps me safe.",
+      think: "What helps you feel safe at night?",
+      tryThis: "Say this verse as your bedtime prayer tonight.",
+      connect: ["Psalm 121:4", "Proverbs 3:24"]
+    },
+    "ps46-10": {
+      ref: "Psalm 46:10",
+      text: "Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth.",
+      context: "This song was written for the sons of Korah, a family of singers. It reminds us that God is our safe place and our strength.",
+      words: [["still", "Quiet and calm"], ["exalted", "Lifted up and honored"], ["heathen", "People who don't know God"]],
+      meaning: "Stop, get quiet, and remember how great God is.",
+      think: "When is it hard for you to be still?",
+      tryThis: "Sit quietly for one whole minute and think about how big God is.",
+      connect: ["Psalm 46:1", "Exodus 14:14"]
+    },
+    "jhn14-15": {
+      ref: "John 14:15",
+      text: "If ye love me, keep my commandments.",
+      context: "Jesus said this to His disciples at their last supper together, the night before He died.",
+      words: [["ye", "You (more than one person)"], ["commandments", "God's instructions"]],
+      meaning: "We show Jesus we love Him by doing what He says.",
+      think: "What is one way you can obey God this week?",
+      tryThis: "Make a list of 3 ways to obey Jesus at home.",
+      connect: ["Exodus 20:1-17", "1 John 5:3"]
+    },
+    "pro17-17": {
+      ref: "Proverbs 17:17",
+      text: "A friend loveth at all times, and a brother is born for adversity.",
+      context: "Another wise saying from Proverbs, a book full of wisdom for everyday life.",
+      words: [["loveth", "Loves"], ["adversity", "Hard times and trouble"]],
+      meaning: "A true friend loves you all the time, especially when life is hard.",
+      think: "How can you be a good friend to someone who is sad?",
+      tryThis: "Do something kind for a friend, brother, or sister this week.",
+      connect: ["John 15:13", "Ruth 1:16"]
+    },
+    "1ti4-12": {
+      ref: "1 Timothy 4:12",
+      text: "Let no man despise thy youth; but be thou an example of the believers, in word, in conversation, in charity, in spirit, in faith, in purity.",
+      context: "Paul wrote this to Timothy, who was young. Paul told him that young people can be great examples!",
+      words: [["despise", "Look down on"], ["example", "Someone others can copy"], ["conversation", "The way you live"], ["charity", "Love"], ["purity", "Being clean and good inside"]],
+      meaning: "You don't have to be grown up to live for God. Kids can show everyone what following Jesus looks like!",
+      think: "Who watches the way you act?",
+      tryThis: "Pick one word from the verse, like love or faith, and practice it all day.",
+      connect: ["1 Samuel 3:10", "Psalm 119:9"]
+    },
+    "deu6-4": {
+      ref: "Deuteronomy 6:4",
+      text: "Hear, O Israel: The LORD our God is one LORD:",
+      context: "Moses said this to God's people before they entered the Promised Land. Jewish families have prayed these words for thousands of years.",
+      words: [["Hear", "Listen and obey"], ["Israel", "God's people"]],
+      meaning: "There is only one true God, and He is our God!",
+      think: "Why is it good news that there is only one true God?",
+      tryThis: "Learn verse 5 next. Jesus called it the greatest commandment!",
+      connect: ["Deuteronomy 6:5", "Mark 12:29"]
+    },
+    "ps27-1": {
+      ref: "Psalm 27:1",
+      text: "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?",
+      context: "King David wrote this song. He trusted God to protect him, even when enemies were all around.",
+      words: [["salvation", "Being rescued and saved"], ["strength", "Power to keep going"]],
+      meaning: "God is my light and my rescuer, so I don't have to be afraid of anyone.",
+      think: "What does it mean that God is your light?",
+      tryThis: "Make a poster of this verse to hang by your bed.",
+      connect: ["Psalm 56:3", "Isaiah 41:10"]
+    },
+    "isa43-2": {
+      ref: "Isaiah 43:2",
+      text: "When thou passest through the waters, I will be with thee; and through the rivers, they shall not overflow thee: when thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee.",
+      context: "God spoke these words through the prophet Isaiah to comfort His people.",
+      words: [["passest", "Go"], ["overflow", "Flood over you"], ["kindle", "Catch fire"]],
+      meaning: "Even in scary, hard times, God is right there with us.",
+      think: "What hard thing do you want God to walk through with you?",
+      tryThis: "Draw yourself walking through a river with God beside you.",
+      connect: ["Daniel 3:25", "Psalm 23:4"]
+    },
+    "mat3-17": {
+      ref: "Matthew 3:17",
+      text: "And lo a voice from heaven, saying, This is my beloved Son, in whom I am well pleased.",
+      context: "This happened when John baptized Jesus in the Jordan River. God spoke from heaven!",
+      words: [["lo", "Look!"], ["beloved", "Dearly loved"], ["pleased", "Happy with"]],
+      meaning: "God the Father loves Jesus, His Son, very much.",
+      think: "What do you think it was like to hear God's voice from heaven?",
+      tryThis: "Read Matthew 3:16 to see what came down like a dove.",
+      connect: ["Mark 1:11", "John 1:29"]
+    },
+    "mat4-19": {
+      ref: "Matthew 4:19",
+      text: "And he saith unto them, Follow me, and I will make you fishers of men.",
+      context: "Jesus said this to Peter and Andrew, two brothers who were fishermen by the Sea of Galilee.",
+      words: [["saith", "Says"], ["fishers of men", "People who bring others to Jesus"]],
+      meaning: "Jesus invites us to follow Him and to help others know Him too.",
+      think: "Who could you tell about Jesus?",
+      tryThis: "Invite a friend to church, or tell them your favorite Bible story.",
+      connect: ["Mark 1:17", "Matthew 28:19"]
+    },
+    "mrk10-14": {
+      ref: "Mark 10:14",
+      text: "But when Jesus saw it, he was much displeased, and said unto them, Suffer the little children to come unto me, and forbid them not: for of such is the kingdom of God.",
+      context: "People brought children to Jesus, and the disciples tried to send them away. Jesus said no!",
+      words: [["displeased", "Upset"], ["suffer", "Allow, let"], ["forbid", "Stop"]],
+      meaning: "Jesus loves children and wants them to come to Him.",
+      think: "How does it feel to know Jesus wants you close to Him?",
+      tryThis: "Talk to Jesus in prayer today, like talking to a friend.",
+      connect: ["Matthew 19:14", "Matthew 18:3"]
+    },
+    "jhn10-11": {
+      ref: "John 10:11",
+      text: "I am the good shepherd: the good shepherd giveth his life for the sheep.",
+      context: "Jesus called Himself the Good Shepherd while teaching about how He cares for His people, His sheep.",
+      words: [["giveth his life", "Dies to save them"], ["sheep", "Jesus' people"]],
+      meaning: "Jesus loves us so much that He gave His life to save us.",
+      think: "Why would a shepherd risk his life for his sheep?",
+      tryThis: "Read Psalm 23 and find all the ways the Shepherd cares for His sheep.",
+      connect: ["Psalm 23:1", "Luke 15:4"]
+    },
+    "luk19-10": {
+      ref: "Luke 19:10",
+      text: "For the Son of man is come to seek and to save that which was lost.",
+      context: "Jesus said this after visiting Zacchaeus, a tax collector whose life was changed.",
+      words: [["Son of man", "A name Jesus called Himself"], ["seek", "Look for"], ["lost", "Far away from God"]],
+      meaning: "Jesus came to find people who are far from God and bring them home.",
+      think: "Why do you think Jesus wanted to visit Zacchaeus?",
+      tryThis: "Be kind to someone who usually gets left out.",
+      connect: ["Luke 15:7", "1 Timothy 1:15"]
+    },
+    "act1-8": {
+      ref: "Acts 1:8",
+      text: "But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judaea, and in Samaria, and unto the uttermost part of the earth.",
+      context: "Jesus said this to His followers right before He went back up to heaven.",
+      words: [["Holy Ghost", "The Holy Spirit"], ["witnesses", "People who tell what they have seen"], ["uttermost", "Farthest"]],
+      meaning: "God's Spirit gives us power to tell the whole world about Jesus.",
+      think: "Where is a place close to home where you could tell someone about Jesus?",
+      tryThis: "Find Jerusalem, Judaea, and Samaria on a Bible map.",
+      connect: ["Acts 2:4", "Matthew 28:19"]
+    },
+    "2co5-17": {
+      ref: "2 Corinthians 5:17",
+      text: "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.",
+      context: "Paul wrote this to the church in Corinth. Paul knew all about being made new!",
+      words: [["creature", "Something God made, a creation"], ["passed away", "Gone"], ["behold", "Look!"]],
+      meaning: "When we belong to Jesus, He makes us new on the inside.",
+      think: "How did Saul change after he met Jesus?",
+      tryThis: "Draw a caterpillar and a butterfly, a picture of becoming new!",
+      connect: ["Acts 9:18", "Ezekiel 36:26"]
+    },
+    "1th5-16": {
+      ref: "1 Thessalonians 5:16-18",
+      text: "Rejoice evermore. Pray without ceasing. In every thing give thanks: for this is the will of God in Christ Jesus concerning you.",
+      context: "Paul wrote this letter to the church in Thessalonica. Just before he visited them, he had been treated badly in Philippi.",
+      words: [["evermore", "Always"], ["ceasing", "Stopping"], ["will of God", "What God wants"]],
+      meaning: "Be joyful, keep talking to God, and thank Him no matter what happens.",
+      think: "What can you thank God for, even on a bad day?",
+      tryThis: "Write down 10 things you are thankful for.",
+      connect: ["Philippians 4:4", "Acts 16:25"]
     }
   },
 
@@ -224,7 +388,55 @@ window.VQ_DATA = {
       q: "What did the angel say about Jesus?", a: "He is risen", opts: ["He is sleeping", "He is risen", "He went fishing"] },
     { id: "s16", icon: "📜", title: "Timothy Learns God's Word", ref: "2 Timothy 3:14-17", verse: "2ti3-16",
       link: "Timothy learned the Scriptures when he was a kid, just like you! All Scripture comes from God.",
-      q: "Since when had Timothy known the holy scriptures?", a: "Since he was a child", opts: ["Since he was a child", "Since he became a king", "Since last week"] }
+      q: "Since when had Timothy known the holy scriptures?", a: "Since he was a child", opts: ["Since he was a child", "Since he became a king", "Since last week"] },
+    { id: "s17", icon: "🪜", title: "Jacob's Dream", ref: "Genesis 28", verse: "ps4-8",
+      link: "Jacob slept outside with a stone for a pillow, and God promised to be with him wherever he went.",
+      q: "What did Jacob see in his dream?", a: "A ladder reaching to heaven", opts: ["A ladder reaching to heaven", "A giant fish", "A burning bush"] },
+    { id: "s18", icon: "🌿", title: "The Burning Bush", ref: "Exodus 3", verse: "ps46-10",
+      link: "At the burning bush, Moses learned who God is. God told Moses His name: I AM.",
+      q: "What was on fire but did not burn up?", a: "A bush", opts: ["A tree house", "A bush", "A boat"] },
+    { id: "s19", icon: "✋", title: "The Ten Commandments", ref: "Exodus 19–20", verse: "jhn14-15",
+      link: "God gave His people the Ten Commandments. Jesus said that if we love Him, we keep His commandments.",
+      q: "Where did God give Moses the commandments?", a: "On Mount Sinai", opts: ["On a boat", "On Mount Sinai", "In a palace"] },
+    { id: "s20", icon: "🌾", title: "Ruth's Big Promise", ref: "Ruth 1–2", verse: "pro17-17",
+      link: "Ruth stayed with Naomi when life was hard. That's what a true friend does!",
+      q: "Ruth told Naomi, \"Whither thou goest...\"", a: "I will go", opts: ["I will go", "I will stay home", "I will hide"] },
+    { id: "s21", icon: "🌙", title: "God Calls Samuel", ref: "1 Samuel 3", verse: "1ti4-12",
+      link: "Samuel was just a boy when God spoke to him, and he listened. Young people can serve God too!",
+      q: "When God called, what did Samuel say?", a: "Speak; for thy servant heareth", opts: ["Speak; for thy servant heareth", "Leave me alone", "I'm too sleepy"] },
+    { id: "s22", icon: "⛰️", title: "Elijah and the Fire", ref: "1 Kings 18", verse: "deu6-4",
+      link: "On Mount Carmel, God showed everyone that He is the one true God.",
+      q: "How did God answer Elijah's prayer?", a: "He sent fire from heaven", opts: ["He sent fire from heaven", "He sent a flood", "He sent a lion"] },
+    { id: "s23", icon: "👑", title: "Brave Queen Esther", ref: "Esther 4–5", verse: "ps27-1",
+      link: "Esther and her people fasted, and then she bravely went to the king to save them. With God, we don't have to be afraid.",
+      q: "Who did Esther go to see to save her people?", a: "The king", opts: ["The king", "A shepherd", "A fisherman"] },
+    { id: "s24", icon: "🔥", title: "The Fiery Furnace", ref: "Daniel 3", verse: "isa43-2",
+      link: "Shadrach, Meshach, and Abednego were thrown into the fire, but God was with them and they were not burned!",
+      q: "How many men did the king see walking in the fire?", a: "Four", opts: ["Two", "Three", "Four"] },
+    { id: "s25", icon: "🕊️", title: "Jesus Is Baptized", ref: "Matthew 3", verse: "mat3-17",
+      link: "When Jesus was baptized, God spoke from heaven and said these very words!",
+      q: "What came down on Jesus like a dove?", a: "The Spirit of God", opts: ["The Spirit of God", "A crown", "A star"] },
+    { id: "s26", icon: "🎣", title: "Jesus Calls Fishermen", ref: "Matthew 4:18-22", verse: "mat4-19",
+      link: "Jesus called fishermen to follow Him, and they followed Him right away!",
+      q: "What did Peter and Andrew leave to follow Jesus?", a: "Their nets", opts: ["Their nets", "Their camels", "Their castle"] },
+    { id: "s27", icon: "🧒", title: "Jesus Loves the Children", ref: "Mark 10:13-16", verse: "mrk10-14",
+      link: "When the disciples tried to send children away, Jesus said: let them come to Me!",
+      q: "What did Jesus do with the children?", a: "Took them in His arms and blessed them", opts: ["Took them in His arms and blessed them", "Sent them home", "Gave them homework"] },
+    { id: "s28", icon: "🐏", title: "The Lost Sheep", ref: "Luke 15:1-7", verse: "jhn10-11",
+      link: "Jesus told about a shepherd who searched for one lost sheep. Jesus is our Good Shepherd!",
+      q: "How many sheep were left when one got lost?", a: "Ninety-nine", opts: ["Ten", "Fifty", "Ninety-nine"] },
+    { id: "s29", icon: "🌳", title: "Zacchaeus Climbs a Tree", ref: "Luke 19:1-10", verse: "luk19-10",
+      link: "Jesus came looking for Zacchaeus. He came to seek and to save the lost!",
+      q: "Why did Zacchaeus climb the tree?", a: "He was too short to see Jesus", opts: ["To pick fruit", "He was too short to see Jesus", "To hide from Jesus"] },
+    { id: "s30", icon: "🌬️", title: "The Holy Spirit Comes", ref: "Acts 2:1-13", verse: "act1-8",
+      link: "Jesus promised power from the Holy Spirit, and on the day of Pentecost the Spirit came!",
+      q: "What appeared above each believer?", a: "Tongues like fire", opts: ["Tongues like fire", "Little clouds", "Gold crowns"] },
+    { id: "s31", icon: "☀️", title: "Saul Meets Jesus", ref: "Acts 9:1-20", verse: "2co5-17",
+      link: "Saul was against Jesus' followers, but Jesus changed him completely. He became Paul!",
+      q: "What happened to Saul on the road to Damascus?", a: "A bright light shone from heaven", opts: ["A bright light shone from heaven", "He found treasure", "He got lost in a storm"] },
+    { id: "s32", icon: "🎶", title: "Singing in Jail", ref: "Acts 16:16-34", verse: "1th5-16",
+      link: "Even in jail, Paul and Silas prayed and sang praises to God. We can give thanks in everything!",
+      q: "What were Paul and Silas doing at midnight in jail?", a: "Praying and singing to God", opts: ["Sleeping", "Praying and singing to God", "Digging a tunnel"] }
   ],
 
   ranks: [
@@ -235,7 +447,9 @@ window.VQ_DATA = {
     { xp: 1000, name: "Shepherd", icon: "🐑" },
     { xp: 1600, name: "Mighty Oak", icon: "🌲" },
     { xp: 2400, name: "Eagle Soarer", icon: "🦅" },
-    { xp: 3500, name: "Word Champion", icon: "👑" }
+    { xp: 3500, name: "Lighthouse", icon: "🗼" },
+    { xp: 5000, name: "Heart of Gold", icon: "💛" },
+    { xp: 7000, name: "Word Champion", icon: "👑" }
   ],
 
   badges: [
@@ -250,6 +464,9 @@ window.VQ_DATA = {
     { id: "reader5", icon: "📖", name: "Story Seeker", desc: "Read 5 stories on the journey" },
     { id: "reader15", icon: "🏆", name: "Whole Story", desc: "Read every story on the journey" },
     { id: "study5", icon: "🔍", name: "Deep Diver", desc: "Open Deep Study 5 times" },
-    { id: "custom", icon: "✍️", name: "From My Bible", desc: "Add a verse from your own Bible" }
+    { id: "custom", icon: "✍️", name: "From My Bible", desc: "Add a verse from your own Bible" },
+    { id: "master15", icon: "💰", name: "Treasure Chest", desc: "Master 15 verses" },
+    { id: "typeit", icon: "⌨️", name: "Super Typer", desc: "Finish a Type It challenge" },
+    { id: "journey", icon: "🏁", name: "Journey Complete", desc: "Finish every stop on the journey" }
   ]
 };
