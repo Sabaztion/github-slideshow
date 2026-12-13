@@ -24,7 +24,7 @@ async function withPage(browser, fn) {
 
 async function testMomentum(browser) {
   return withPage(browser, async (page, errors) => {
-    await page.goto(fileUrl('momentum.html'));
+    await page.goto(fileUrl('momentum/index.html'));
     await page.waitForSelector('#nowTitle');
 
     const initialTitle = await page.textContent('#nowTitle');
@@ -66,7 +66,7 @@ async function testMomentum(browser) {
 
 async function testKeystone(browser) {
   return withPage(browser, async (page, errors) => {
-    await page.goto(fileUrl('keystone.html'));
+    await page.goto(fileUrl('keystone/index.html'));
     await page.waitForSelector('#assets .asset');
 
     const countBefore = await page.locator('#assets .asset').count();
@@ -112,7 +112,7 @@ async function testKeystone(browser) {
 
 async function testTideline(browser) {
   return withPage(browser, async (page, errors) => {
-    await page.goto(fileUrl('tideline.html'));
+    await page.goto(fileUrl('tideline/index.html'));
     await page.waitForSelector('#safeAmt');
 
     const safeText = await page.textContent('#safeAmt');
@@ -149,7 +149,7 @@ async function testTideline(browser) {
 
 async function testPolyglot(browser) {
   return withPage(browser, async (page, errors) => {
-    await page.goto(fileUrl('polyglot.html'));
+    await page.goto(fileUrl('relay/index.html'));
     await page.waitForSelector('.phrase');
 
     await page.locator('.phrase').nth(1).click();
@@ -182,7 +182,7 @@ async function testPolyglot(browser) {
 
 async function testMiqat(browser) {
   return withPage(browser, async (page, errors) => {
-    await page.goto(fileUrl('salah.html'));
+    await page.goto(fileUrl('miqat/index.html'));
     await page.waitForSelector('#nextName');
 
     await page.fill('#clock', '0');
@@ -208,7 +208,7 @@ async function testMiqat(browser) {
 
 async function testCommons(browser) {
   return withPage(browser, async (page, errors) => {
-    await page.goto(fileUrl('commons.html'));
+    await page.goto(fileUrl('commons/index.html'));
     await page.waitForSelector('.post');
 
     const countBefore = await page.locator('.post').count();
@@ -262,12 +262,12 @@ async function testCommons(browser) {
 async function main() {
   const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium', args: ['--no-sandbox'] });
   const suite = [
-    ['momentum.html', testMomentum],
-    ['keystone.html', testKeystone],
-    ['tideline.html', testTideline],
-    ['polyglot.html', testPolyglot],
-    ['salah.html', testMiqat],
-    ['commons.html', testCommons],
+    ['momentum/index.html', testMomentum],
+    ['keystone/index.html', testKeystone],
+    ['tideline/index.html', testTideline],
+    ['relay/index.html', testPolyglot],
+    ['miqat/index.html', testMiqat],
+    ['commons/index.html', testCommons],
   ];
 
   let allPassed = true;
